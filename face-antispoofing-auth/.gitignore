@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Local logs - keep the folder, ignore generated content
+logs/*.csv
+!logs/.gitkeep
+
+# OS / editor junk
+.DS_Store
+.vscode/
+.idea/
